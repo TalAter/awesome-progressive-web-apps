@@ -88,6 +88,7 @@ If you want to contribute, please read the [contribution guidelines](contributin
 ### IndexedDB
 
 - [IndexedDB API](https://developer.mozilla.org/en/docs/Web/API/IndexedDB_API) - API docs, key concepts, and sample code from Mozilla.
+- [What is IndexedDB?](https://html5advent.com/guides/indexeddb) - How onupgradeneeded, transactions and indexes work, how much a browser lets you store, and when to pick it over localStorage.
 
 ### Installable Web Apps
 
