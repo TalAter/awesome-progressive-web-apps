@@ -98,6 +98,7 @@ If you want to contribute, please read the [contribution guidelines](contributin
 
 - [RealFaviconGenerator](http://realfavicongenerator.net/) - A great way to generate all the images, favicons, and associated files needed to display your app icon across different browsers.
 - [Android Asset Studio - Launcher Icon Generator](https://romannurik.github.io/AndroidAssetStudio/icons-launcher.html) - Generate Android style icons.
+- [WOBverse](https://wobverse.com/) - Free installable browser photo editor and animator with on-device processing and offline support for core editing, styles, Warp, project saving and PNG/APNG/GIF export.
 
 ### Web Share APIs
 
